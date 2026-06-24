@@ -1,9 +1,22 @@
 # -hayleyzhuAIGC
 Everything you need for AIGC related work for NON-TECH people
-Overviewsymphony-shoppable-video is a Claude skill (works in Cowork and Claude Code). Given a product, a visual reference, and a promo, it generates everything you need to produce a vertical short-form ad in Symphony Creative Studio:• Per-shot AI-video prompts (English, model-optimized)• A 4-beat structure timed 2 / 6 / 3 / 4s — Hook → Build → Turn → CTA• Localized overlay & CTA copy (Chinese + English by default; any language on request)• Reusable character + look locks so the person and style never drift across shotsEvery output is 15 seconds, 9:16, fully AI-generated with no real faces.Features• 🔒 Drift-proof locks — CHAR + LOOK blocks pasted verbatim into every shot.• 🧱 4-beat board — register-aware beat 3 (horror reversal or soft payoff).• 🚫 Overlay discipline — brand names, prices, numbers, logos and cards never go in image prompts (they render blurry); they're all post overlays.• 🎨 No vague adjectives — a built-in table swaps "cinematic / beautiful / glossy" for concrete, renderable noun phrases.• 🌍 Localization — English prompts, target-language text + VO.• 🧠 Learning loop — remembers your defaults in symphony-prefs.md and gets more tuned over time.Repository structure￼symphony-shoppable-video/
+
+Overviewsymphony-shoppable-video is a Claude skill (works in Cowork and Claude Code). Given a product, a visual reference, and a promo, it generates everything you need to produce a vertical short-form ad in Symphony Creative Studio:
+• Per-shot AI-video prompts (English, model-optimized)
+• A 4-beat structure timed 2 / 6 / 3 / 4s — Hook → Build → Turn → CTA
+• Localized overlay & CTA copy (Chinese + English by default; any language on request)
+• Reusable character + look locks so the person and style never drift across shotsEvery output is 15 seconds, 9:16, fully AI-generated with no real faces.Features
+• 🔒 Drift-proof locks — CHAR + LOOK blocks pasted verbatim into every shot.
+• 🧱 4-beat board — register-aware beat 3 (horror reversal or soft payoff).
+• 🚫 Overlay discipline — brand names, prices, numbers, logos and cards never go in image prompts (they render blurry); they're all post overlays.
+• 🎨 No vague adjectives — a built-in table swaps "cinematic / beautiful / glossy" for concrete, renderable noun phrases.
+• 🌍 Localization — English prompts, target-language text + VO.
+• 🧠 Learning loop — remembers your defaults in symphony-prefs.md and gets more tuned over time
+
+.Repository structure￼symphony-shoppable-video/
 ├── SKILL.md            # the skill (instructions Claude loads)
 ├── symphony-prefs.md   # optional; learned user preferences, written over time
-└── README.md           # this fileInstallationThis is a personal/project skill — it is not built into the web or mobile apps.Cowork (Claude desktop app)Open the packaged .skill file and click Save skill, then restart.Claude Code (personal skill)￼bashgit clone https://github.com/<you>/symphony-shoppable-video.git
+└── README.md           # this fileInstallationThis is a personal/project skill — it is not built into the web or mobile apps.Cowork Open the packaged .skill file and click Save skill, then restart.Claude Code (personal skill)￼bashgit clone https://github.com/<you>/symphony-shoppable-video.git
 mkdir -p ~/.claude/skills
 cp -R symphony-shoppable-video ~/.claude/skills/Project skill (share with a repo)￼bashmkdir -p .claude/skills
 cp -R symphony-shoppable-video .claude/skills/
