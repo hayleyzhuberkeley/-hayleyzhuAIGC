@@ -1,0 +1,29 @@
+FORMAT: 15 seconds, 6 shots, 9:16 vertical, live-action cinematic micro-drama. No on-screen text, no subtitles, no captions, no price callouts, no readable typography anywhere.
+
+CONCEPT: An ex-couple meet by chance in an open parking lot. He is returning a cardboard box of her belongings and is visibly thrown by how good she looks. She stays warm, unbothered and in control, turns down his attempt to reconnect, and leaves. The final shot reveals the product in her bag as the private reason behind her glow-up. The product is never pitched to camera; it is discovered.
+
+CAST LOCK: WOMAN - mid-20s, long sleek straight dark hair, small silver hoop earrings, cream cropped zip-up windbreaker, black leggings, chunky white sneakers, small deep-red leather shoulder bag. Calm, amused, self-possessed. MAN - late-20s, athletic build, short fade and trimmed beard, plain white crew-neck t-shirt, chunky silver chain, silver watch, forearm tattoos, black trousers, white sneakers, carrying a plain unmarked cardboard box against his hip. Same faces, hair and wardrobe in every shot.
+
+SETTING LOCK: Wide, nearly empty suburban parking lot at late-afternoon golden hour, a glossy black sedan beside them, bare trees and a low retail strip far in the background, big sky with broken clouds.
+
+CAMERA / STYLE: Handheld-stabilized cinema camera, 50mm and 85mm lenses, shallow depth of field, over-the-shoulder shot/reverse-shot coverage with soft foreground shoulder blur, natural skin texture, gentle breathing camera motion, straight cuts only on dialogue beats. No zooms, no VFX, no speed ramps.
+
+GRADE / PALETTE: Soft warm golden-hour key from camera left, cool blue-grey sky and asphalt, low-contrast filmic grade with lifted blacks and creamy highlights. Wardrobe stays neutral (cream, white, black) with one deep-red bag accent so the product is the only saturated object in the film. The product keeps its true packaging colors; if the product is dark or neutral, keep the red bag accent and let a warm rim light separate it from the bag.
+
+SOUND: Spoken on-camera dialogue between the two characters, natural and close-miked, conversational American English. Quiet outdoor ambience: light wind, distant traffic, a car door thunk. A soft, slow R&B / neo-soul instrumental bed (warm electric piano, muted bass, no vocals) sits under the dialogue and swells gently on the final shot.
+
+VARIABLE SLOTS: [PRODUCT] = the advertised product in its real packaging. [PRODUCT ROUTINE LINE] = four to six natural words for what she has been doing with this product category (for example "taking my supplements"). Everything else is fixed.
+
+SCENE 1 (0.0-2.5s): Medium over-the-shoulder shot from behind the woman, looking at the man as he steps toward her holding the cardboard box out. Golden backlight on his shoulders, sky behind him. He looks down at the box, then up at her and pauses, caught off guard. Dialogue - MAN: "Hold on. You gonna take this?"
+
+SCENE 2 (2.5-5.0s): Wide profile two-shot, both standing face to face beside the black sedan, full bodies in frame, low sun behind them. He shifts the box to his hip and looks her up and down, grinning. She keeps her hands relaxed at her sides. Dialogue - MAN: "Damn. You look good. You been in the gym?"
+
+SCENE 3 (5.0-8.0s): Tight close-up on the woman, over his blurred shoulder. Slow confident half-smile, a small head tilt, steady eye contact. Dialogue - WOMAN: "Eating better, [PRODUCT ROUTINE LINE], minding my business."
+
+SCENE 4 (8.0-10.5s): Tight close-up on the man, over her blurred shoulder. He leans in, hopeful and a little flustered; her shoulder does not move. Dialogue - MAN: "We should catch up." WOMAN (calm, off-camera): "We just did. I wish you the best."
+
+SCENE 5 (10.5-12.5s): Medium tracking shot following the woman from behind as she walks away toward her own car, hair swinging, red bag on her shoulder; she glances back once with a small smile and opens the driver door. Rack focus to the background where the man stands frozen, still holding the box.
+
+SCENE 6 (12.5-15.0s): Inside the car. Close-up of [PRODUCT] resting upright on top of an open black gym bag on the passenger seat, warm sunlight raking across its packaging; slow rack focus and tilt up to the woman's profile in the driver's seat as she exhales and smiles to herself, sunset sky through the windshield. Dialogue - WOMAN (quiet, to herself): "Turns out I just needed to see it for myself." Music swells and resolves.
+
+NEGATIVE: no on-screen text, no subtitles, no logos added, no watermarks, no extra characters, no phone screens, no product held up to camera, no direct address to camera, no wardrobe or face changes between shots, no distorted hands, no warped packaging.

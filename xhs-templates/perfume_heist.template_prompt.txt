@@ -1,0 +1,29 @@
+FORMAT: 15 seconds, 6 shots, 9:16 vertical, glossy cinematic fashion-film comedy. No on-screen text, no subtitles, no captions, no credits, no price callouts, no invented readable typography. Any newspaper, signage or departure board is illegible blur.
+
+CONCEPT: A playful luxury heist. Two serious couriers in black suits carry a briefcase containing the product through a grand train station. A cool, charming thief steals it with a brush-pass, disappears into a resort-wear disguise, and sprays the product into the air; the mist transforms the station into a sunlit beach. The couriers, now in beachwear, finally spot him through binoculars relaxing on a yacht with the product. The product is the treasure everyone wants.
+
+CAST LOCK: COURIER A - tall man with short dark coiled hair, black slim suit, white shirt, thin black tie. COURIER B - tall man with wavy dark shoulder-skimming hair, identical black suit and tie. THIEF - lean man with spiky bleached-blond hair; first in a navy suit, pale blue shirt and burgundy tie with black leather gloves, later in an open white linen shirt, white trousers, dark sunglasses and flip-flops. Faces and hair stay consistent in every shot.
+
+SETTING LOCK: A vast beaux-arts railway concourse with honey-colored stone, a marble staircase, tall arched windows, a vaulted ceiling, a brass information kiosk and commuters streaming past in motion blur. Final location: a bright white-sand beach and turquoise sea with a white motor yacht offshore.
+
+CAMERA / STYLE: Anamorphic-style 35mm look, shallow depth of field, confident dolly and Steadicam moves, low angles, fast foreground-crossing wipes from passing commuters used as transitions, crisp match cuts on movement, light comedic timing in performance. Mild film grain.
+
+GRADE / PALETTE: Station: rich amber and gold tungsten glow, deep navy and black wardrobe, soft halation on windows and lamps. Beach: clean saturated turquoise, sky blue and white with bright red and blue swim-short accents. The product is the single jewel-toned object in the station scenes. The briefcase lining, the spray mist and the sea tone take their hue from the product's own color so the transition feels caused by the product; warm products may shift the beach toward golden-hour sand and coral sky while keeping the gold-station to open-air-beach contrast.
+
+SOUND: No spoken narration. Music only. Upbeat retro caper score: walking upright bass, brushed snare, bongos, muted brass stabs and finger snaps, in the spirit of a 1960s heist film. Sound effects on the cuts: briefcase latches click, shoe squeaks on marble, a whoosh on each commuter wipe, one long atomizer spritz that blooms into ocean waves and gulls, a binocular focus click, and a final brass sting on the product close-up.
+
+VARIABLE SLOTS: [PRODUCT] = the advertised product in its real packaging. [PRODUCT COLOR] = the dominant color of the product, used for the case lining and the mist. Everything else is fixed.
+
+SCENE 1 (0.0-2.0s): Point of view from inside a briefcase as the lid swings open: Courier A and Courier B lean in and look down against a pale sky, pleased. Quick punch-in to [PRODUCT] lying in a fitted recess of plush velvet lining in [PRODUCT COLOR], light sliding across it. Latch clicks, bass line starts.
+
+SCENE 2 (2.0-4.5s): Station concourse. Side tracking shot of the two couriers striding in step through the crowd, Courier B carrying the black briefcase. Rack focus up to the marble staircase where the Thief in his navy suit stands still above the moving crowd, watching them, then starts down the steps.
+
+SCENE 3 (4.5-7.0s): Low angle at knee height. The Thief walks past the couriers in the opposite direction; a commuter crosses the lens as a dark wipe, and a black-gloved hand smoothly lifts the briefcase handle away in the pass. Cut to a frontal medium two-shot of the couriers stopping, staring at an empty open palm, then at each other in disbelief.
+
+SCENE 4 (7.0-9.5s): Wide shot by the brass kiosk. The couriers sprint in and skid to a stop, heads turning left and right in comic unison. Right behind them the Thief, now in white linen and sunglasses, stands casually hidden behind a raised newspaper with illegible print, briefcase by his flip-flops. They run off the wrong way; he lowers the paper with a small smile.
+
+SCENE 5 (9.5-12.5s): Medium low angle on the Thief as he raises [PRODUCT] high overhead and releases one long spritz. The camera tilts up with the fine mist in [PRODUCT COLOR] toward the vaulted ceiling and arched windows; the mist spreads and dissolves the ceiling into open blue sky. Without a cut, the camera tilts back down onto a bright beach where the two couriers now stand in graphic t-shirts and red and blue swim shorts, scanning the horizon; Courier A lifts binoculars.
+
+SCENE 6 (12.5-15.0s): Binocular point of view with a black twin-circle matte: the Thief reclines on the deck of a white yacht in his white linen, briefcase beside him, giving a lazy wave with [PRODUCT] in hand. Fast push through the matte into an extreme close-up of [PRODUCT] held between his fingers against the sparkling sea, sunlight flaring through it. Brass sting, hold.
+
+NEGATIVE: no on-screen text, no subtitles, no credits, no readable newspaper or signage, no added logos, no real landmark names, no weapons, no violence, no extra products, no face or hair changes between shots, no warped hands, no deformed packaging, no flicker in the mist transition.

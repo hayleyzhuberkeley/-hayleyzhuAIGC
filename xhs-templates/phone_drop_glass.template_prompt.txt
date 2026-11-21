@@ -1,0 +1,27 @@
+FORMAT: 15 seconds, 6 shots, 9:16 vertical, real-footage look, single locked-off setup. No on-screen text, no subtitles, no captions, no price callouts, no readable typography on the phone screen or anywhere else.
+
+CONCEPT: A simple practical illusion. A smartphone is used as a "lid" on a large clear glass vessel. Each time the hand taps above the phone, a product seems to drop straight out of the phone screen and tumble into the glass, piling up until the vessel is full. The phone shows a "before" image at the start and an "after" image at the end, so the falling products read as the cause of the change.
+
+SETTING LOCK: Bright minimalist home interior. One oversized clear glass vessel (a big balloon goblet or wide-mouth vase, about 30 cm tall) stands centered on a white stone tabletop. Soft neutral wall behind with out-of-focus framed art. The vessel never moves.
+
+CAMERA / STYLE: One static tripod shot at table height, straight on, vessel centered in the lower two thirds of frame, phone and hand working in the upper third. Smartphone-camera realism, deep focus, natural daylight, no camera moves at all. The six shots are the same framing separated by hidden jump cuts on the beat, so the result feels like one continuous take. Only one hand and forearm ever enter frame, from the left, with clean natural nails.
+
+GRADE / PALETTE: Clean high-key daylight, white and warm-grey surroundings, soft window shadows, crisp glass reflections, true-to-life neutral grade with no filter. The setting stays colorless on purpose so the products supply all the color; tabletop, wall art and any filler material inside the vessel (crushed ice, clear glass pebbles, tissue) may take a faint tint from the product palette but the room must stay light and neutral.
+
+SOUND: No spoken narration. Music only. Light, bouncy minimal pop instrumental around 110 BPM with finger snaps and a soft bass pulse. Every product drop lands exactly on a beat with a crisp glassy clink and a soft thud; a small whoosh when the phone is laid down and when it is lifted; a bright chime on the final reveal.
+
+VARIABLE SLOTS: [PRODUCTS] = five to eight units of the advertised product and its range in real packaging. [BEFORE IMAGE] = a text-free photo on the phone showing the problem state the product addresses. [AFTER IMAGE] = a text-free photo on the phone showing the result state. Vessel shape and filler material may adapt to the product; the phone-as-lid drop mechanism is fixed.
+
+SCENE 1 (0.0-2.5s): The vessel stands empty. A hand enters from the left holding a smartphone horizontally above the vessel, screen facing camera, showing [BEFORE IMAGE]. The hand holds still for a beat so the image reads.
+
+SCENE 2 (2.5-4.5s): The hand tilts the phone flat, screen up, and sets it down across the rim of the vessel like a lid. A soft whoosh and a light tap of the phone on glass. The hand lifts a few centimeters and hovers, fingers together, palm down.
+
+SCENE 3 (4.5-7.5s): The hand makes a quick downward tap toward the phone. On the beat, the first of [PRODUCTS] drops from the underside of the phone as if it passed through the screen, tumbles down inside the glass and lands with a clink. A second tap, a second product falls and lands against the first.
+
+SCENE 4 (7.5-10.5s): Faster rhythm. Three or four more taps in time with the music; with each one another product falls through the phone and stacks in the vessel at varied angles, some bouncing off the glass wall. The vessel fills to roughly two thirds. Products are clearly visible through the glass with clean reflections.
+
+SCENE 5 (10.5-13.0s): The hand grips the phone, lifts it off the rim with a whoosh and turns the screen back to camera above the full vessel. The screen now shows [AFTER IMAGE]. Bright chime.
+
+SCENE 6 (13.0-15.0s): Hold. The hand keeps the phone steady beside the top of the vessel while the pile of [PRODUCTS] settles slightly; one last product slides a centimeter and rests. Daylight glints on the glass. End on the full vessel and the after image together.
+
+NEGATIVE: no on-screen text, no text or UI on the phone screen, no subtitles, no added logos, no camera movement, no zoom, no second hand, no liquid, no broken glass, no products floating or flying sideways, no morphing packaging, no distorted fingers, no change of room between shots.
